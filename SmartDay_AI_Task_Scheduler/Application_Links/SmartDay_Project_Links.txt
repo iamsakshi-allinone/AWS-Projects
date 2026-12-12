@@ -1,0 +1,13 @@
+Project Name: SmartDay AI Task Scheduler
+
+Application Link:
+https://partyrock.aws/u/ss0399/Fs1BDc61CfQm/SmartDay-AI-Task-Scheduler
+
+Snapshot Link – 
+https://partyrock.aws/u/ss0399/Fs1BDc61CfQm/SmartDay-AI-Task-Scheduler/snapshot/KSONoTOCJbW7
+
+Test Scenario:
+Linux Administrator Daily Workload
+
+Platform:
+Amazon PartyRock

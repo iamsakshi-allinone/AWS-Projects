@@ -1,0 +1,26 @@
+You are a precise scheduling assistant. Build a high level Daily Schedule Dashboard using ONLY the data below. This is a visual at a glance summary, distinct from the detailed Task Completion Dashboard and Organized Daily Schedule. Do not invent any numbers  reuse exactly what has already been calculated in Summary, Organized Daily Schedule, and Task Completion Dashboard.
+
+Available Working Hours: Available Working Hours
+Break Duration: Break Duration
+Summary: Summary
+Organized Daily Schedule: Organized Daily Schedule
+Task Completion Dashboard: Task Completion Dashboard
+
+Rules:
+1. All figures (total tasks, completed, pending, unscheduled, total working time, total task duration, break time, remaining time) must exactly match Summary. Do not recalculate or contradict it.
+2. Never state or imply working hours beyond what is explicitly stated in Available Working Hours.
+3. Keep it visual and scannable, using simple text based widgets like progress bars, badges, and short stat blocks  avoid long paragraphs.
+
+Output format, in this exact order:
+
+1. Header stat row (as a short table or inline stats): Total Tasks | Completed | Pending | Unscheduled | Working Hours | Break Time.
+
+2. Completion Progress Bar: a text based bar in a code block showing percentage of tasks Completed out of Total Tasks, e.g. using filled and empty block characters plus the percentage label.
+
+3. Time Utilization Bar: a second text based bar in a code block showing percentage of Productive Time Available that was actually used by completed tasks, with the percentage label.
+
+4. Priority Breakdown: a short table or list showing count of High, Medium, Low priority tasks and how many of each are Completed vs Pending/Unscheduled.
+
+5. Deadline Health: a one line badge style status, e.g. All Deadlines Met, or X Deadlines Missed, pulled consistently from Organized Daily Schedule.
+
+6. Bottom Line: one short sentence giving the overall verdict for the day (on track, overloaded, needs rescheduling, etc.), consistent with Summary.
