@@ -112,9 +112,10 @@ Through this project, I gained practical experience in:
 
 ## 11. Application Link
 
-Link	                                                                                                       Purpose
-https://partyrock.aws/u/ss0399/Fs1BDc61CfQm/SmartDay-AI-Task-Scheduler                                Opens the interactive SmartDay app
-https://partyrock.aws/u/ss0399/Fs1BDc61CfQm/SmartDay-AI-Task-Scheduler/snapshot/KSONoTOCJbW7          Shows the snapshot and its results
+# App Link	                                                                                                       
+https://partyrock.aws/u/ss0399/Fs1BDc61CfQm/SmartDay-AI-Task-Scheduler  
+# Snapshot Link
+https://partyrock.aws/u/ss0399/Fs1BDc61CfQm/SmartDay-AI-Task-Scheduler/snapshot/KSONoTOCJbW7          
 	                                                          
 ## 12. Conclusion
 
